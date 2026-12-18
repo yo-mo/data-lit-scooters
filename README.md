@@ -3,6 +3,7 @@
 Jonas Emanuel Molz, Elham Shahrokhi, Victoria Lee Hampel​ 
 
 Repository: [https://github.com/yo-mo/data-lit-scooters](https://github.com/yo-mo/data-lit-scooters)
+
 **Hypotheses**:  
 Tübingen has the second largest student population in Germany with university students making up around 34% of the city’s inhabitants [1]. According to Oostendorp et al 2022, the younger German demographic (aged 18 \- 29\) is the largest group of users of shared E-scooters at 43.5% [2]. 
 
